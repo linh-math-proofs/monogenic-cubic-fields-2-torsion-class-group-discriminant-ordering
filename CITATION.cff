@@ -10,7 +10,7 @@ authors:
 abstract: "Bhargava, Hanke, and Shankar proved that monogenic cubic fields, ordered by the height of a monogenized pair, have average 2-torsion in the class group equal to 3/2 (totally real) and 2 (complex), and average 2-torsion in the narrow class group equal to 5/2 (totally real); they left open whether the same holds when the fields themselves are ordered by discriminant. We prove that it does, with power-saving error terms. More generally, for every fixed n ≥ 1 and every large collection Σ of local specifications, the n-monogenic averages 5/4 + ρ(Σ)/4, 3/2 + ρ(Σ)/2, and 2 + ρ(Σ)/2 persist under discriminant ordering for monogenized pairs, and for isomorphism classes of fields when Σ is negation-invariant (with an explicit corrected density otherwise). The deep cusp of the discriminant region is cut off with rational abc, a Chan–Koymans cusp count, and uniform 2-torsion bounds; the remaining bulk is handled by a curvature cut in Siegel coordinates and a slab-adapted Frobenius sieve."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/monogenic-cubic-fields-2-torsion-class-group-discriminant-ordering"
-date-released: "2026-12-23"
+date-released: "2026-12-24"
 doi: "10.5281/zenodo.25555542"
 identifiers:
   - type: doi

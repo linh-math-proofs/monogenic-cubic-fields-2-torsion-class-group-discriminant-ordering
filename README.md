@@ -6,7 +6,8 @@
 
 ## Quick Idea (Overview)
 
-[![Research Overview](OVERVIEW.png)](OVERVIEW.pdf)
+[![Research Overview (page 1)](OVERVIEW-1.png)](OVERVIEW.pdf)
+[![Research Overview (page 2)](OVERVIEW-2.png)](OVERVIEW.pdf)
 
 **Download:** [Overview PDF](https://github.com/linh-math-proofs/monogenic-cubic-fields-2-torsion-class-group-discriminant-ordering/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/monogenic-cubic-fields-2-torsion-class-group-discriminant-ordering/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.25555542)
 

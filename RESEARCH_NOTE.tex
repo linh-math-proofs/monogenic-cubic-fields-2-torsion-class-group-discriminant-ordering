@@ -223,6 +223,8 @@ Throughout, $n \ge 1$ and the sign $\pm$ are fixed.
 
 \subsection{Cusp bounds}
 
+Lemmas~\ref{lem:hall} and~\ref{lem:slice} adapt the Hall-type cusp and slicing bounds of our companion note~\cite{Le432}.
+
 \begin{lemma}\label{lem:hall}
 \begin{enumerate}
 \item\label{hall1} For every $\varepsilon > 0$ there is $C_\varepsilon$ with $|x| \le C_\varepsilon|x^3 - y^2|^{2+\varepsilon}$ for all integers $x,y$ with $x^3 \ne y^2$.
@@ -269,7 +271,7 @@ For~\ref{sl3}, the kernel of $\Cl^+(K) \to \Cl(K)$ is $\{\pm1\}^{r_1}/\mathrm{sg
 
 \subsection{Two geometric tools}
 
-The next two lemmas are used for the nonmaximal tail of the pair sieve and again for multiple monogenizers. Both rest on one observation: a cubic whose invariant $I$ is large compared with its discriminant (Lemma~\ref{lem:jet}) or with its index (Lemma~\ref{lem:sector}) has two roots that nearly collide. This pins the form to a rational approximation of a near-double root, or pins $\pi(\alpha)$ to a thin sector around a root line.
+The next two lemmas (adapted from the Taylor-jet/Farey and root-line sector lemmas of~\cite{Le432}) are used for the nonmaximal tail of the pair sieve and again for multiple monogenizers. Both rest on one observation: a cubic whose invariant $I$ is large compared with its discriminant (Lemma~\ref{lem:jet}) or with its index (Lemma~\ref{lem:sector}) has two roots that nearly collide. This pins the form to a rational approximation of a near-double root, or pins $\pi(\alpha)$ to a thin sector around a root line.
 
 \begin{lemma}\label{lem:jet}
 \begin{enumerate}
@@ -336,7 +338,7 @@ For squarefree $q_2$ coprime to $M_*$, the substitution $f(x + r_0y,y) = nx^3 + 
 \end{equation}
 preserving $I$ and $J$ and dividing $\Disc$ by $q_2^2$. Reducible forms number $O_n(X^{1/2}\log X)$: such a form has a rational root $r$, and writing $g(t + r) = t(t^2 + At + B)$ for $g(t) = t^3 + bt^2 + nct + n^2d$ forces $B^2|A^2 - 4B| \le n^2X$. Inclusion--exclusion in $q_1$ (totally ramified) and $q_2$ (nonmaximal) up to cut-offs $M_1, M_2$ is exact up to tails weighted by the divisor bound $X^{\varepsilon/2}$.
 
-\emph{Case $r = 2$.} Put $Z_0 := n^{2/3}X^{1/3}$. The range $I \ge \frac14(n^2X)^{2/3}$ costs $O(X^{2/3+\varepsilon})$ by Lemma~\ref{lem:hall}\ref{hall2}. Split the rest into $\mathcal{I}_0 := [-2Z_0,Z_0)$ and $O(\log X)$ dyadic ranges $\mathcal{I}$ of values of $I$ with $I \asymp Z \ge Z_0$. On each range put $\Phi_{\mathcal{I}} := \sup_{\mathcal{I}}\varphi^\pm_{n^2X} \ll XZ^{-3/2}$, and note $\int_{\mathcal{I}}\varphi^\pm_{n^2X} \ll XZ^{-1/2}$. Take
+\emph{Case $r = 2$.} This sieve argument adapts the direct binary-cubic-form sieve of~\cite{Le432}. Put $Z_0 := n^{2/3}X^{1/3}$. The range $I \ge \frac14(n^2X)^{2/3}$ costs $O(X^{2/3+\varepsilon})$ by Lemma~\ref{lem:hall}\ref{hall2}. Split the rest into $\mathcal{I}_0 := [-2Z_0,Z_0)$ and $O(\log X)$ dyadic ranges $\mathcal{I}$ of values of $I$ with $I \asymp Z \ge Z_0$. On each range put $\Phi_{\mathcal{I}} := \sup_{\mathcal{I}}\varphi^\pm_{n^2X} \ll XZ^{-3/2}$, and note $\int_{\mathcal{I}}\varphi^\pm_{n^2X} \ll XZ^{-1/2}$. Take
 \[
 M_1 = M_2 := \max(1,n^{1/3}X^{1/3}Z^{-1/2}), \qquad Q'_{\mathcal{I}} := \min(n^{-1}Z^{3/4}, X^{1/3}Z^{-1/4}).
 \]
@@ -560,6 +562,8 @@ In the last formula, the types $0$, $2+$, and $2-$ have $\chi_\infty = +1$ and t
 \end{proof}
 
 \section{From pairs to fields}\label{sec:fields}
+
+The following multiple-monogenizer bound adapts the corresponding estimate of~\cite{Le432} from monogenizers to $n$-monogenizers.
 
 \begin{proposition}\label{prop:multi}
 Let $m_n(\OO_K)$ be the number of classes $\pm\bar\alpha$ of $n$-monogenizers of $K$. For $\varepsilon > 0$,
